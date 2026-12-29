@@ -34,7 +34,7 @@ Introducción a la Inteligencia Artificial para el uso diario e investigativo
 
 <span class="mono">2025</span>
 
-Presentation for the Maestría en Estudios de Género y Educación para la Sexualidad (MEGES), Universidad de Caldas
+Presentation for the master's program *Maestría en Estudios de Género y Educación para la Sexualidad* (MEGES), Universidad de Caldas
 
 [Slides (PDF)](/assets/pdf/2025b-presentacion-ia-ucaldas-meges.pdf)
 
