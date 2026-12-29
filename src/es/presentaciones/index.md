@@ -28,4 +28,16 @@ Presentación para el curso "General View of China, Traditional Folk Songs", Ton
 
 </li>
 
+<li>
+
+Introducción a la Inteligencia Artificial para el uso diario e investigativo
+
+<span class="mono">2025</span>
+
+Presentación para la Maestría en Estudios de Género y Educación para la Sexualidad (MEGES), Universidad de Caldas
+
+[Diapositivas (PDF)](/assets/pdf/2025b-presentacion-ia-ucaldas-meges.pdf)
+
+</li>
+
 </ul>

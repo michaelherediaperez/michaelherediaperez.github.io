@@ -28,4 +28,16 @@ Colombia: A Country That Sounds Like Its Geography
 
 </li>
 
+<li>
+
+Introducción a la Inteligencia Artificial para el uso diario e investigativo
+
+<span class="mono">2025</span>
+
+为卡尔达斯大学性别研究与性教育硕士项目（Maestría en Estudios de Género y Educación para la Sexualidad，MEGES）所做的报告
+
+[幻灯片（PDF）](/assets/pdf/2025b-presentacion-ia-ucaldas-meges.pdf)
+
+</li>
+
 </ul>
